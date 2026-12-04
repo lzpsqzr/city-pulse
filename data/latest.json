@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T23:38:28.493Z",
+  "updatedAt": "2026-12-04T02:44:18.726Z",
   "city": "上海",
   "metrics": {
     "resale": {
       "avgPrice": 51636,
       "unit": "元/平米",
-      "change": 0
+      "change": null
     },
     "new": {
       "avgPrice": 76107,
@@ -100,17 +100,6 @@
       "status": "在售"
     },
     {
-      "name": "保利|建发·印象青城",
-      "url": "https://sh.newhouse.fang.com/loupan/1210199222.htm",
-      "district": "青浦",
-      "ringLocation": "外环以外",
-      "address": "青浦城中北路与盈秀路交汇处",
-      "unitPrice": 43279,
-      "totalPrice": 455,
-      "layout": "三居/ 四居 —94~185平米",
-      "status": "在售"
-    },
-    {
       "name": "凤栖观云",
       "url": "https://sh.newhouse.fang.com/loupan/1210224364.htm",
       "district": "青浦",
@@ -130,6 +119,17 @@
       "unitPrice": 154168,
       "totalPrice": 1619,
       "layout": "三居/ 四居 —105~288平米",
+      "status": "在售"
+    },
+    {
+      "name": "中建壹品·外滩元境二期",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223978.htm",
+      "district": "杨浦",
+      "ringLocation": "中内环间",
+      "address": "杨浦东依奎文路、西至规划三星南路、南邻周家牌路,北至杭州路",
+      "unitPrice": 132332,
+      "totalPrice": 900,
+      "layout": "一居/ 二居/ 三居/ 四居 —68~174平米",
       "status": "在售"
     },
     {
