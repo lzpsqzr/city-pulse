@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T02:44:18.726Z",
+  "updatedAt": "2026-12-05T10:00:09.734Z",
   "city": "上海",
   "metrics": {
     "resale": {
-      "avgPrice": 51636,
+      "avgPrice": 52270,
       "unit": "元/平米",
-      "change": null
+      "change": 1.23
     },
     "new": {
       "avgPrice": 76107,
@@ -16,53 +16,53 @@
   "districts": [
     {
       "name": "黄浦",
-      "price": 99447,
-      "change": 0
+      "price": 98799,
+      "change": -0.65
     },
     {
       "name": "徐汇",
-      "price": 92688,
-      "change": 0
+      "price": 92297,
+      "change": -0.42
     },
     {
       "name": "静安",
-      "price": 73564,
-      "change": 0
+      "price": 73264,
+      "change": -0.41
     },
     {
       "name": "长宁",
-      "price": 73034,
-      "change": 0
+      "price": 72832,
+      "change": -0.28
     },
     {
       "name": "虹口",
-      "price": 60377,
-      "change": 0
+      "price": 60081,
+      "change": -0.49
     },
     {
       "name": "普陀",
-      "price": 56845,
-      "change": 0
+      "price": 57023,
+      "change": 0.31
     },
     {
       "name": "杨浦",
-      "price": 55641,
-      "change": 0
+      "price": 55472,
+      "change": -0.3
     },
     {
       "name": "闵行",
-      "price": 49619,
-      "change": 0
+      "price": 49264,
+      "change": -0.72
     },
     {
       "name": "浦东",
-      "price": 49183,
-      "change": 0
+      "price": 49172,
+      "change": -0.02
     },
     {
       "name": "青浦",
-      "price": 36329,
-      "change": 0
+      "price": 35912,
+      "change": -1.15
     }
   ],
   "newProperties": [
@@ -172,7 +172,7 @@
       "ringLocation": "中外环间",
       "address": "宝山南蕰藻路和长临路交叉口",
       "unitPrice": 73585,
-      "totalPrice": null,
+      "totalPrice": 824,
       "layout": "三居/ 四居 —112~146平米",
       "status": "在售"
     }
