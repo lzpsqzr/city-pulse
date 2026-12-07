@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:43:31.150Z",
+  "updatedAt": "2026-12-07T10:49:55.692Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -73,7 +73,7 @@
       "ringLocation": "外环以外",
       "address": "闵行东至都庄路,南至01-22a-07地块(近六磊塘),西至01-22a-07地块,北至01-22a-0",
       "unitPrice": 68498,
-      "totalPrice": 671,
+      "totalPrice": 680,
       "layout": "三居/ 四居 —98~140平米",
       "status": "在售"
     },
@@ -97,17 +97,6 @@
       "unitPrice": 69900,
       "totalPrice": 600,
       "layout": "三居/ 四居 —93~143平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利|建发·印象青城",
-      "url": "https://sh.newhouse.fang.com/loupan/1210199222.htm",
-      "district": "青浦",
-      "ringLocation": "外环以外",
-      "address": "青浦城中北路与盈秀路交汇处",
-      "unitPrice": 43279,
-      "totalPrice": 455,
-      "layout": "三居/ 四居 —94~185平米",
       "status": "在售"
     },
     {
@@ -155,6 +144,17 @@
       "status": "在售"
     },
     {
+      "name": "保利外滩曜",
+      "url": "https://sh.newhouse.fang.com/loupan/1210222862.htm",
+      "district": "杨浦",
+      "ringLocation": "内环以内",
+      "address": "杨浦惠民路与许昌路交叉口",
+      "unitPrice": 145258,
+      "totalPrice": 1670,
+      "layout": "三居/ 四居 —115~161平米",
+      "status": "在售"
+    },
+    {
       "name": "建发海宸",
       "url": "https://sh.newhouse.fang.com/loupan/1210220086.htm",
       "district": "杨浦",
@@ -166,14 +166,14 @@
       "status": "在售"
     },
     {
-      "name": "保利·外滩曜",
-      "url": "https://sh.newhouse.fang.com/loupan/1210222862.htm",
-      "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦惠民路与许昌路交叉口",
-      "unitPrice": 145258,
-      "totalPrice": 1670,
-      "layout": "三居/ 四居 —115~161平米",
+      "name": "金茂·满誉",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223526.htm",
+      "district": "宝山",
+      "ringLocation": "中外环间",
+      "address": "宝山南蕰藻路和长临路交叉口",
+      "unitPrice": 73585,
+      "totalPrice": 824,
+      "layout": "三居/ 四居 —112~146平米",
       "status": "在售"
     }
   ],
