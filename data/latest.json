@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:49:55.692Z",
+  "updatedAt": "2026-12-08T12:40:14.898Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -74,7 +74,7 @@
       "address": "闵行东至都庄路,南至01-22a-07地块(近六磊塘),西至01-22a-07地块,北至01-22a-0",
       "unitPrice": 68498,
       "totalPrice": 680,
-      "layout": "三居/ 四居 —98~140平米",
+      "layout": "三居/ 四居 —100~140平米",
       "status": "在售"
     },
     {
@@ -111,6 +111,17 @@
       "status": "在售"
     },
     {
+      "name": "保利虹桥和颂·璟园",
+      "url": "https://sh.newhouse.fang.com/loupan/1210224334.htm",
+      "district": "青浦",
+      "ringLocation": "外环以外",
+      "address": "青浦福店路东侧,紧邻北青公路、赵重公路",
+      "unitPrice": 39669,
+      "totalPrice": 377,
+      "layout": "三居/ 四居 —95~139平米",
+      "status": "在售"
+    },
+    {
       "name": "保利·珺园",
       "url": "https://sh.newhouse.fang.com/loupan/1210223476.htm",
       "district": "杨浦",
@@ -129,7 +140,7 @@
       "address": "杨浦东依奎文路、西至规划三星南路、南邻周家牌路,北至杭州路",
       "unitPrice": 132332,
       "totalPrice": 900,
-      "layout": "一居/ 二居/ 三居/ 四居 —68~174平米",
+      "layout": "一居/ 二居/ 三居/ 四居 —111~174平米",
       "status": "在售"
     },
     {
@@ -141,17 +152,6 @@
       "unitPrice": 135500,
       "totalPrice": 1136,
       "layout": "三居/ 四居 —100~137平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利外滩曜",
-      "url": "https://sh.newhouse.fang.com/loupan/1210222862.htm",
-      "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦惠民路与许昌路交叉口",
-      "unitPrice": 145258,
-      "totalPrice": 1670,
-      "layout": "三居/ 四居 —115~161平米",
       "status": "在售"
     },
     {
