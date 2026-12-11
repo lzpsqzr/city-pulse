@@ -1,0 +1,181 @@
+{
+  "updatedAt": "2026-12-11T17:26:24.181Z",
+  "city": "上海",
+  "metrics": {
+    "resale": {
+      "avgPrice": 52270,
+      "unit": "元/平米",
+      "change": 0
+    },
+    "new": {
+      "avgPrice": 76107,
+      "unit": "元/平米",
+      "change": 0.12
+    }
+  },
+  "districts": [
+    {
+      "name": "黄浦",
+      "price": 98799,
+      "change": -0.65
+    },
+    {
+      "name": "徐汇",
+      "price": 92297,
+      "change": -0.42
+    },
+    {
+      "name": "静安",
+      "price": 73264,
+      "change": -0.41
+    },
+    {
+      "name": "长宁",
+      "price": 72832,
+      "change": -0.28
+    },
+    {
+      "name": "虹口",
+      "price": 60081,
+      "change": -0.49
+    },
+    {
+      "name": "普陀",
+      "price": 57023,
+      "change": 0.31
+    },
+    {
+      "name": "杨浦",
+      "price": 55472,
+      "change": -0.3
+    },
+    {
+      "name": "闵行",
+      "price": 49264,
+      "change": -0.72
+    },
+    {
+      "name": "浦东",
+      "price": 49172,
+      "change": -0.02
+    },
+    {
+      "name": "青浦",
+      "price": 35912,
+      "change": -1.15
+    }
+  ],
+  "newProperties": [
+    {
+      "name": "保利·都汇和煦",
+      "url": "https://sh.newhouse.fang.com/loupan/1210222840.htm",
+      "district": "闵行",
+      "ringLocation": "外环以外",
+      "address": "闵行东至都庄路,南至01-22a-07地块(近六磊塘),西至01-22a-07地块,北至01-22a-0",
+      "unitPrice": 68498,
+      "totalPrice": 680,
+      "layout": "三居/ 四居 —100~140平米",
+      "status": "在售"
+    },
+    {
+      "name": "大华·锦樾",
+      "url": "https://sh.newhouse.fang.com/loupan/1210224196.htm",
+      "district": "宝山",
+      "ringLocation": "外环以外",
+      "address": "宝山东至教育路,南至顾新路,西至电台南路,北至顾太路",
+      "unitPrice": 50492,
+      "totalPrice": 555,
+      "layout": "三居 —110~169平米",
+      "status": "在售"
+    },
+    {
+      "name": "保利·光合上城/跃城",
+      "url": "https://sh.newhouse.fang.com/loupan/1210193876.htm",
+      "district": "闵行",
+      "ringLocation": "外环以外",
+      "address": "闵行兰莲路168弄",
+      "unitPrice": 69900,
+      "totalPrice": 600,
+      "layout": "三居/ 四居 —93~143平米",
+      "status": "在售"
+    },
+    {
+      "name": "保利|建发·印象青城",
+      "url": "https://sh.newhouse.fang.com/loupan/1210199222.htm",
+      "district": "青浦",
+      "ringLocation": "外环以外",
+      "address": "青浦城中北路与盈秀路交汇处",
+      "unitPrice": 43279,
+      "totalPrice": 455,
+      "layout": "三居/ 四居 —94~185平米",
+      "status": "在售"
+    },
+    {
+      "name": "凤栖观云",
+      "url": "https://sh.newhouse.fang.com/loupan/1210224364.htm",
+      "district": "青浦",
+      "ringLocation": "外环以外",
+      "address": "青浦东至杨字宇港,西至新木桥路,南至北青公路,北至南叙路",
+      "unitPrice": 43000,
+      "totalPrice": 417,
+      "layout": "三居/ 四居 —105~129平米",
+      "status": "在售"
+    },
+    {
+      "name": "保利虹桥和颂·璟园",
+      "url": "https://sh.newhouse.fang.com/loupan/1210224334.htm",
+      "district": "青浦",
+      "ringLocation": "外环以外",
+      "address": "青浦福店路东侧,紧邻北青公路、赵重公路",
+      "unitPrice": 39669,
+      "totalPrice": 377,
+      "layout": "三居/ 四居 —95~139平米",
+      "status": "在售"
+    },
+    {
+      "name": "保利·珺园",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223476.htm",
+      "district": "杨浦",
+      "ringLocation": "中外环间",
+      "address": "杨浦江湾城路和国秀路交汇处",
+      "unitPrice": 154168,
+      "totalPrice": 1619,
+      "layout": "三居/ 四居 —105~288平米",
+      "status": "在售"
+    },
+    {
+      "name": "中建壹品·外滩元境二期",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223978.htm",
+      "district": "杨浦",
+      "ringLocation": "中内环间",
+      "address": "杨浦东依奎文路、西至规划三星南路、南邻周家牌路,北至杭州路",
+      "unitPrice": 132332,
+      "totalPrice": 900,
+      "layout": "一居/ 二居/ 三居/ 四居 —111~174平米",
+      "status": "在售"
+    },
+    {
+      "name": "建发海宸",
+      "url": "https://sh.newhouse.fang.com/loupan/1210220086.htm",
+      "district": "杨浦",
+      "ringLocation": "中外环间",
+      "address": "杨浦江湾城路与殷高东路交汇处",
+      "unitPrice": 130517,
+      "totalPrice": 2334,
+      "layout": "三居/ 四居 —105~235平米",
+      "status": "在售"
+    },
+    {
+      "name": "金茂·满誉",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223526.htm",
+      "district": "宝山",
+      "ringLocation": "中外环间",
+      "address": "宝山南蕰藻路和长临路交叉口",
+      "unitPrice": 73585,
+      "totalPrice": 824,
+      "layout": "三居/ 四居 —112~146平米",
+      "status": "在售"
+    }
+  ],
+  "resaleProperties": []
+}
