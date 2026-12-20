@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:17:06.844Z",
+  "updatedAt": "2026-12-20T07:26:49.956Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -155,14 +155,14 @@
       "status": "在售"
     },
     {
-      "name": "保利外滩启PARK77",
-      "url": "https://sh.newhouse.fang.com/loupan/1210207574.htm",
+      "name": "翎翠滨江",
+      "url": "https://sh.newhouse.fang.com/loupan/1210202066.htm",
       "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦长阳路江浦路交叉口(近江浦公园站)",
-      "unitPrice": 135500,
-      "totalPrice": 1136,
-      "layout": "三居/ 四居 —100~137平米",
+      "ringLocation": "中内环间",
+      "address": "杨浦杨浦公园南侧",
+      "unitPrice": 109341,
+      "totalPrice": 970,
+      "layout": "三居/ 四居 —105~143平米",
       "status": "在售"
     },
     {
