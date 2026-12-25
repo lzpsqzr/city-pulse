@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:06:00.662Z",
+  "updatedAt": "2026-12-25T08:24:53.355Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -144,17 +144,6 @@
       "status": "在售"
     },
     {
-      "name": "保利·外滩曜",
-      "url": "https://sh.newhouse.fang.com/loupan/1210222862.htm",
-      "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦惠民路与许昌路交叉口",
-      "unitPrice": 145258,
-      "totalPrice": 1670,
-      "layout": "三居/ 四居 —115~161平米",
-      "status": "在售"
-    },
-    {
       "name": "保利外滩启PARK77",
       "url": "https://sh.newhouse.fang.com/loupan/1210207574.htm",
       "district": "杨浦",
@@ -174,6 +163,17 @@
       "unitPrice": 73585,
       "totalPrice": 824,
       "layout": "三居/ 四居 —112~146平米",
+      "status": "在售"
+    },
+    {
+      "name": "SH178",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223428.htm",
+      "district": "静安",
+      "ringLocation": "内环以内",
+      "address": "静安东至福建北路,南至天潼路,西至浙江北路,北至七浦路",
+      "unitPrice": 180350,
+      "totalPrice": null,
+      "layout": "四居 —195~235平米",
       "status": "在售"
     }
   ],
