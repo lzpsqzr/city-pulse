@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:50:59.134Z",
+  "updatedAt": "2027-01-01T09:06:06.272Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -8,9 +8,9 @@
       "change": 0
     },
     "new": {
-      "avgPrice": 76107,
+      "avgPrice": 77323,
       "unit": "元/平米",
-      "change": 0.12
+      "change": 1.6
     }
   },
   "districts": [
@@ -166,14 +166,14 @@
       "status": "在售"
     },
     {
-      "name": "凤栖观云",
-      "url": "https://sh.newhouse.fang.com/loupan/1210224364.htm",
-      "district": "青浦",
-      "ringLocation": "外环以外",
-      "address": "青浦东至杨字宇港,西至新木桥路,南至北青公路,北至南叙路",
-      "unitPrice": 46018,
+      "name": "安澜上海",
+      "url": "https://sh.newhouse.fang.com/loupan/1210223402.htm",
+      "district": "徐汇",
+      "ringLocation": "内环以内",
+      "address": "徐汇枫林路街道东安路454号",
+      "unitPrice": 180182,
       "totalPrice": null,
-      "layout": "三居/ 四居 —105~129平米",
+      "layout": "三居/ 四居/ 五居 —169~365平米",
       "status": "在售"
     }
   ],
