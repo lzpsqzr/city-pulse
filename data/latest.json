@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:06:06.272Z",
+  "updatedAt": "2027-01-02T08:42:12.177Z",
   "city": "上海",
   "metrics": {
     "resale": {
@@ -65,117 +65,6 @@
       "change": -1.15
     }
   ],
-  "newProperties": [
-    {
-      "name": "保利·都汇和煦",
-      "url": "https://sh.newhouse.fang.com/loupan/1210222840.htm",
-      "district": "闵行",
-      "ringLocation": "外环以外",
-      "address": "闵行东至都庄路,南至01-22a-07地块(近六磊塘),西至01-22a-07地块,北至01-22a-0",
-      "unitPrice": 68498,
-      "totalPrice": 680,
-      "layout": "三居/ 四居 —100~140平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利·光合上城/跃城",
-      "url": "https://sh.newhouse.fang.com/loupan/1210193876.htm",
-      "district": "闵行",
-      "ringLocation": "外环以外",
-      "address": "闵行兰莲路168弄",
-      "unitPrice": 69900,
-      "totalPrice": 600,
-      "layout": "三居/ 四居 —93~143平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利·外滩曜",
-      "url": "https://sh.newhouse.fang.com/loupan/1210222862.htm",
-      "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦惠民路与许昌路交叉口",
-      "unitPrice": 145258,
-      "totalPrice": 1670,
-      "layout": "三居/ 四居 —115~165平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利外滩启PARK77",
-      "url": "https://sh.newhouse.fang.com/loupan/1210207574.htm",
-      "district": "杨浦",
-      "ringLocation": "内环以内",
-      "address": "杨浦长阳路江浦路交叉口(近江浦公园站)",
-      "unitPrice": 135500,
-      "totalPrice": 1136,
-      "layout": "三居/ 四居 —100~137平米",
-      "status": "在售"
-    },
-    {
-      "name": "翎翠滨江",
-      "url": "https://sh.newhouse.fang.com/loupan/1210202066.htm",
-      "district": "杨浦",
-      "ringLocation": "中内环间",
-      "address": "杨浦杨浦公园南侧",
-      "unitPrice": 109341,
-      "totalPrice": 970,
-      "layout": "三居/ 四居 —105~143平米",
-      "status": "在售"
-    },
-    {
-      "name": "建发·静安源",
-      "url": "https://sh.newhouse.fang.com/loupan/1210224424.htm",
-      "district": "静安",
-      "ringLocation": "中内环间",
-      "address": "静安汶水路辅路与江场三路交汇处",
-      "unitPrice": 124998,
-      "totalPrice": 1437,
-      "layout": "三居/ 四居 —115~143平米",
-      "status": "在售"
-    },
-    {
-      "name": "保利·苏河珺",
-      "url": "https://sh.newhouse.fang.com/loupan/1210224076.htm",
-      "district": "长宁",
-      "ringLocation": "内环以内",
-      "address": "长宁东至长芝大厦、南至规划白玉路、西至万航渡路、北至华联创意广场",
-      "unitPrice": 143897,
-      "totalPrice": null,
-      "layout": "三居/ 四居 —112~174平米",
-      "status": "在售"
-    },
-    {
-      "name": "SH178",
-      "url": "https://sh.newhouse.fang.com/loupan/1210223428.htm",
-      "district": "静安",
-      "ringLocation": "内环以内",
-      "address": "静安东至福建北路,南至天潼路,西至浙江北路,北至七浦路",
-      "unitPrice": 180350,
-      "totalPrice": 3517,
-      "layout": "四居 —195~235平米",
-      "status": "在售"
-    },
-    {
-      "name": "绿城·黄浦ONE",
-      "url": "https://sh.newhouse.fang.com/loupan/1210223100.htm",
-      "district": "黄浦",
-      "ringLocation": "内环以内",
-      "address": "黄浦东至南车站路、西至东方苑、南至丽园路规划绿地、北至陆家浜路",
-      "unitPrice": 171000,
-      "totalPrice": 2610,
-      "layout": "三居/ 四居 —155~193平米",
-      "status": "在售"
-    },
-    {
-      "name": "安澜上海",
-      "url": "https://sh.newhouse.fang.com/loupan/1210223402.htm",
-      "district": "徐汇",
-      "ringLocation": "内环以内",
-      "address": "徐汇枫林路街道东安路454号",
-      "unitPrice": 180182,
-      "totalPrice": null,
-      "layout": "三居/ 四居/ 五居 —169~365平米",
-      "status": "在售"
-    }
-  ],
+  "newProperties": [],
   "resaleProperties": []
 }
